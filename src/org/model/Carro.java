@@ -12,7 +12,7 @@ public class Carro {
 
     public Carro(){
         this.marca = "";
-        this.modelo = "";
+        this.modelo = " ";
         this.ano = 0;
         this.preco = 0.0;
     }
